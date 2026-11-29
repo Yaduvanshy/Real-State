@@ -1,7 +1,7 @@
 # SKS TRINITY INFRABUILD - Official Civil Construction & Real Estate Website
 
 **"Bridges of Trust, Beams of Tomorrow."**  
-**Location:** Gomti Nagar, Lucknow, Uttar Pradesh  
+**Office Address:** JASWANT NAGAR NEAR-SRM PUBLIC SCHOOL, NAWABGANJ (BARABANKI), EDC, FAIZABAD, 225001  
 **Founder:** Er. Shivakant (+91 9519823393)  
 **Engineering:** Er. Skand Gupta Manas (+91 7037647788)  
 **Operations & Commercial:** Er. Shubham Goel (+91 9044471801)  
@@ -19,18 +19,24 @@
 
 ## Overview
 
-Official web platform for **SKS Trinity Infrabuild**, civil engineering contractors, structural retrofitting experts, and waterproofing specialists based in Gomti Nagar, Lucknow. The website features an executive **Mobile-First Light Theme** with an architectural **Logoholic Background Atmosphere** aligned with the official corporate logo color palette and typography:
+Official web platform for **SKS Trinity Infrabuild**, civil engineering contractors, structural retrofitting experts, and waterproofing specialists headquartered at **Jaswant Nagar, Nawabganj (Barabanki), EDC, Faizabad - 225001**, serving Barabanki, Lucknow, Faizabad and Uttar Pradesh.
 
-- **Mobile-First Architecture:** Responsive fluid containers, touch-optimized targets (>=48px), sticky mobile quick-action conversion bar (Call, WhatsApp, Consult), and zero horizontal overflow.
-- **Logoholic Architectural Atmosphere:** High-resolution architectural watermarks of the official SKS Trinity Infrabuild superstructure emblem embedded subtly (opacity 0.035 - 0.055) into section canvases (Hero, About, Services, Methodology, Quality, Leadership, Contact, and Footer) with a blueprint grid background.
-- **Direct Email Dispatch to `skstrinityinfrabuild@gmail.com`:** Real-time client consultation requests emailed straight to `skstrinityinfrabuild@gmail.com` via FormSubmit AJAX with loading spinners, instant confirmation, and native form POST fallback.
-- **Primary Headings Typography:** **`Outfit`** (Google Fonts) — sharp, geometric, modern architectural cuts.
-- **Body & Content Typography:** **`Plus Jakarta Sans`** (Google Fonts) — open counters, exceptional readability and hierarchy.
-- **Logo Charcoal Slate:** `#1E2832` / `#141C24` (Top bar, footers, headers, crisp high-contrast typography)
-- **Logo Metallic Gold:** `#C5A038` / `#9A7B1A` (Primary brand accent, icons, badges, borders)
-- **Logo Gomti Wave Blue:** `#2B5876` / `#4A7C99` (Secondary brand accent, retrofitting badges)
-- **Specialized Waterproofing Teal:** `#0D9488` (Advanced chemical & membrane waterproofing accent)
-- **Architectural Canvas:** `#F8F9FA` with pure `#FFFFFF` card surfaces
+The website features an executive **Light Logo Color Theme** with an architectural **Logoholic Background Atmosphere** aligned with the official corporate logo color palette and typography:
+
+- **Light Logo Color Theme:** Canvas rendered in signature light logo gold (`#FAF6EA` / `#FDFBF7`) with ambient radial gold/wave glows, subtle blueprint grid lines, and crisp pure `#FFFFFF` card surfaces.
+- **Full-Width Official Engineering Office:** Clean, expansive headquarters section featuring direct tap-to-call cards for all project engineers, verified office address, email link, and direct 1-click WhatsApp connect.
+- **Official Office Address:** JASWANT NAGAR NEAR-SRM PUBLIC SCHOOL, NAWABGANJ (BARABANKI), EDC, FAIZABAD, 225001.
+- **Our Services in 2-in-a-Row Grid:** Services displayed in an executive 2x2 grid on tablet & desktop (`grid-cols-1 md:grid-cols-2`) with balanced height and 4 distinct capability boxes per card.
+- **Refined Architectural Typography:**
+  - Headings: **`Outfit`** (Google Fonts) — sharp, geometric, modern architectural cuts (`font-weight: 800`, `letter-spacing: -0.025em`, `text-wrap: balance`).
+  - Body & Content: **`Plus Jakarta Sans`** (Google Fonts) — open counters, exceptional readability (`font-feature-settings: "cv02", "cv03", "cv04", "cv11"`).
+- **Cross-Device Compatibility:** Responsive fluid containers, touch-optimized targets (>=48px), 16px form field font-lock (preventing iOS Safari focus zoom), sticky mobile quick-action conversion bar (Call, WhatsApp, Contact), and zero horizontal overflow.
+- **Logo Brand Color Harmony:**
+  - Logo Charcoal Slate: `#1E2832` / `#141C24`
+  - Logo Metallic Gold: `#C5A038` / `#9A7B1A` / `#856610`
+  - Logo Gomti Wave Blue: `#2B5876` / `#4A7C99`
+  - Specialized Waterproofing Teal: `#0D9488`
+  - Architectural Canvas: `#FAF6EA` with pure `#FFFFFF` card surfaces
 
 ---
 
@@ -38,45 +44,29 @@ Official web platform for **SKS Trinity Infrabuild**, civil engineering contract
 
 1. **Mobile-First Brand Header & Sticky Action Bar:**
    - Official SKS Trinity Infrabuild emblem integrated via high-resolution base64 for offline & online portability.
-   - Top contact bar with direct engineering tap-to-call lines (Er. Skand, Er. Shivakant, Er. Shubham Goel).
+   - Top contact bar with direct engineering tap-to-call lines (Er. Skand, Er. Shivakant, Er. Shubham Goel) and updated Barabanki/Faizabad office location.
    - Mobile slide-down menu with direct engineer call shortcuts and WhatsApp links.
-   - Fixed mobile bottom conversion bar (`Call Now`, `WhatsApp`, `Consult`) for maximum client reach.
+   - Fixed mobile bottom conversion bar (`Call Now`, `WhatsApp`, `Office`) for maximum client reach.
 
 2. **Core Pillars & Operational Philosophy:**
    - 5-step operational philosophy: Client requirements, planning before execution, quality-conscious materials, systematic supervision, and clear milestone communication.
    - Three Core Pillars: **QUALITY** (IS-Code durability), **SAFETY** (Zero-compromise safety culture), and **TIMELY** (Planned milestone handover).
 
-3. **Vision, Mission & Core Values:**
-   - Vision & Mission for infrastructure and civil construction across Uttar Pradesh.
-   - 6 Values: Quality, Integrity, Safety, Commitment, Customer Focus, and Excellence.
-
-4. **4 Core Services Breakdown:**
-   - `01` **New Building Work:** RCC framed structures, villas, duplexes, commercial complexes.
-   - `02` **Retrofitting Work:** Carbon fiber wrapping, concrete column/beam jacketing, chemical rebaring, micro-concreting.
-   - `03` **Renovation Work:** Turnkey remodeling, architectural modifications, marble flooring, weather-proof façade painting.
+3. **4 Core Services Breakdown (2 in a Row on Desktop):**
+   - `01` **New Building Work:** Villas & duplexes, commercial plazas, RCC superstructures, turnkey handover.
+   - `02` **Retrofitting Work:** Column & beam jacketing, FRP & carbon fiber wrapping, chemical rebaring, stability audits.
+   - `03` **Renovation Work:** Turnkey remodeling, façade modernization, marble & stonework, MEP renewal.
    - `04` **Waterproofing Solutions (All Types):**
-     - *Terrace & Roof:* Multi-layer elastomeric membrane, APP torch-on sheet, UV-resistant PU liquid membrane.
-     - *Basement & Retaining Walls:* External HDPE sheet membrane, negative-side crystalline tanking, box-type waterproofing.
-     - *Bathrooms & Wet Areas:* Polymer-modified cementitious coatings, flexible corner joint sealing.
-     - *Expansion Joints & Cracks:* High-pressure polyurethane (PU) and epoxy injection grouting.
-     - *Water Tanks & Sumps:* Food-grade non-toxic epoxy coatings, crystalline hydrostatic barriers.
-     - *Podium & Sunken Slabs:* Drainage cell boards, geotextile filtration, brick bat coba gradient waterproofing.
+     - *Terrace & Roofs:* Multi-layer elastomeric membrane, APP torch-on sheet, UV PU coating.
+     - *Basement & Retaining:* External HDPE membranes, negative crystalline tanking, box-type tanking.
+     - *Bathrooms & Wet Areas:* Polymer-modified cementitious coatings, flexible fiber-mesh joint seals.
+     - *PU Grouting & Tanks:* High-pressure crack injection & food-grade water tank epoxy barriers.
 
-5. **7-Stage Project Execution Methodology:**
-   - Systematic workflow from scope definition and estimation to structural execution, quality reviews, and handover.
-
-6. **Quality & Safety Rigor:**
-   - Quality control benchmarks, safety culture protocols, and 6 on-site focus checks (grade mix proportions, rebar spacing, shuttering rigidity, curing regimen, masonry alignment, housekeeping).
-
-7. **Leadership & Organization Structure:**
-   - **Er. Shivakant** - Founder & Managing Director (+91 9519823393)
-   - **Er. Skand Gupta Manas** - Structural & Civil Engineering (+91 7037647788)
-   - **Er. Shubham Goel** - Operations & Commercial Coordination (+91 9044471801)
-
-8. **Direct Site Consultation Booking & Email Delivery:**
-   - Request Site Consultation form (`#consultationForm`) configured with direct email dispatch to `skstrinityinfrabuild@gmail.com`.
-   - Native fallback ensures deliverability even if client network tools restrict background AJAX.
-   - Direct dialing and WhatsApp links for all three project engineers.
+4. **Full-Width Official Engineering Headquarters:**
+   - Direct engineering lines for Er. Shivakant (+91 9519823393), Er. Skand Gupta (+91 7037647788), and Er. Shubham Goel (+91 9044471801).
+   - Instant WhatsApp dispatch with prefilled inquiry message.
+   - Direct email shortcut to `skstrinityinfrabuild@gmail.com`.
+   - Clear operational hours and project reach across Uttar Pradesh.
 
 ---
 
@@ -85,7 +75,7 @@ Official web platform for **SKS Trinity Infrabuild**, civil engineering contract
 ```
 sks-trinity-infrabuild/
 ├── CNAME               # Custom domain routing (skstrinityinfrabuild.com)
-├── index.html          # Self-contained single-page website with mobile-first logoholic layout
+├── index.html          # Self-contained single-page website with light logo theme
 ├── logo.jpg            # Official corporate brand identity
 ├── logo-symbol.jpg     # Official emblem symbol
 ├── style.css           # Modular stylesheet with Outfit & Plus Jakarta Sans typography
